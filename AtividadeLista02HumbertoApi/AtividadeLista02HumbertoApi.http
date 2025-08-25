@@ -1,0 +1,6 @@
+@AtividadeLista02HumbertoApi_HostAddress = http://localhost:5298
+
+GET {{AtividadeLista02HumbertoApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
